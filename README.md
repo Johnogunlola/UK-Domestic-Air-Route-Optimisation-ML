@@ -205,10 +205,8 @@ Route-month load factors cluster in the **0.70–0.90** range, consistent with t
 5. **Gains are larger on the median route than the weighted network for MAPE.** MAPE falls about 18% on the median route but only about 4% when weighted by passengers, so the biggest routes are the hardest to improve in percentage terms.
 6. **Forecasts can drive decisions.** Turning forecasts into explicit rules gives planners recommendations they can read and audit.
 
-<img width="934" height="480" alt="image" src="https://github.com/user-attachments/assets/989cc732-ef50-4623-8e33-558d4522b385" />
 
-
-<img width="897" height="673" alt="image" src="https://github.com/user-attachments/assets/42adda80-5e68-415a-9caf-159d6e5a7440" />
+<img width="975" height="532" alt="image" src="https://github.com/user-attachments/assets/28208c1b-2670-408f-b514-7d6892a74fd7" />
 
 
 ---
